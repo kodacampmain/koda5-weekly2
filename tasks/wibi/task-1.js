@@ -1,3 +1,12 @@
+/**
+ * @param {number} number 
+ * 
+ * @description Sebuah fungsi bernama triangle yang menerima satu parameter bertipe data nomor
+ *              dan harus nomor positif. Fungsi ini harus menampilkan banyak karakter dengan nilai
+ *              yang dimasukkan ke dalam parameter.
+ * 
+ * @returns {string}
+ */
 export function triangle(number) {
   let str = "";
 
