@@ -71,5 +71,12 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
+  // ProcessNumbers
+  try {
+    const changes = wibi.processNumbers([1, 2, 3, 4, 5]);
+    console.log(changes);
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
