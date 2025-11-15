@@ -39,3 +39,30 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Task Wibi
+ */
+
+import wibi from "./tasks/wibi/index.js";
+
+console.log("===========================================");
+// Use IIFE here
+(function taskWibi() {
+  // Triangle
+  // Success
+  try {
+    const changes = wibi.triangle(10);
+    console.log(changes);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // Failed
+  try {
+    const changes = wibi.triangle("10");
+    console.log(changes);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+console.log("===========================================");
