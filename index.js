@@ -64,5 +64,12 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
+  // BuatRentang
+  try {
+    const changes = wibi.buatRentang(1, 10);
+    console.log(changes);
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
