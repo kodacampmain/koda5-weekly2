@@ -39,3 +39,19 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Task Adit
+ */
+
+import adit from "./tasks/adit/index.js";
+
+console.log("===========================================");
+
+(function taskAdit5() {
+  adit.getDataFromServer(true, adit.processData);
+
+  adit.getDataFromServer(false, adit.processData);
+})();
+
+console.log("===========================================");
