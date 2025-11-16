@@ -39,3 +39,30 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Tasks Adit
+ */
+
+import adit from "./tasks/adit/index.js";
+
+(function taskAdit3() {
+  //succses
+  try {
+    const buat = adit.buatRentang(1, 5);
+    console.log(buat);
+    const buat2 = adit.buatRentang(5, 10);
+    console.log(buat2);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  //failed
+  try {
+    const buat = adit.buatRentang("k", 5);
+    console.log(buat);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+console.log("===========================================");
