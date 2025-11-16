@@ -78,5 +78,18 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
+  // FetchData
+  // Success
+  try {
+    wibi.fetchingData(200);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // Failed
+  try {
+    wibi.fetchingData();
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
