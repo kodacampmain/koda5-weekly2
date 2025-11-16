@@ -91,5 +91,18 @@ console.log("===========================================");
   } catch (error) {
     console.log(error.message);
   }
+  // GetDataFromServer
+  // Success
+  try {
+    wibi.startGetData(200);
+  } catch (error) {
+    console.log(error.message);
+  }
+  // Failed
+  try {
+    wibi.startGetData();
+  } catch (error) {
+    console.log(error.message);
+  }
 })();
 console.log("===========================================");
