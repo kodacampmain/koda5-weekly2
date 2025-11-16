@@ -1,3 +1,11 @@
+/**
+ * @param {*} status 
+ * @param {processData} callback 
+ * 
+ * @description Sebuah fungsi bernama getDataFromServer mensimulasikan pengambilan data dari server
+ *              dengan setTimeout dan menerima callback yang akan di panggil setelah data berhasil
+ *              diambil.
+ */
 const getDataFromServer = (status, callback) => {
   if (status) {
     setTimeout(() => {
@@ -11,6 +19,14 @@ const getDataFromServer = (status, callback) => {
   }
 };
 
+/**
+ * @callback processData
+ * @param {*} data 
+ * @param {*} err 
+ * 
+ * @description Sebuah function callback bernama processData untuk handling error dengan menggunakan
+ *              try-catch dan meng-outputkan data dari parameter callback hasil pemanggilan getDataFromServer.
+ */
 function processData(data, err) {
   try {
     if (err) {
