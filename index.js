@@ -39,3 +39,39 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Task Adit
+ */
+import adit from "./tasks/adit/index.js";
+console.log("===========================================");
+
+(function taskAdit4() {
+  //then catch
+  //  then() menangani hasil sukses dari promise
+  // catch() menangani error jika promise gagal
+  adit
+    .fetchData(true)
+    .then((oke) => {
+      console.log("then-catch:", oke);
+    })
+    .catch((error) => {
+      console.log("then-catch:", error);
+    });
+
+  //async await
+  // async await membuat penulisan Promise lebih rapi seperti kode sinkron
+  // try menangkap sukses (resolve)
+  // catch menangkap error (reject)
+  const getData = async () => {
+    try {
+      const hasil = await adit.fetchData(false);
+      console.log("async-await:", hasil);
+    } catch (error) {
+      console.log("async-await:", error);
+    }
+  };
+
+  getData();
+})();
+console.log("===========================================");
