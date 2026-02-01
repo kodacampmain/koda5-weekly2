@@ -39,3 +39,36 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Task Adit
+ */
+
+import adit from "./tasks/adit/index.js";
+
+console.log("===========================================");
+
+(function taskAdit2() {
+  //success
+  try {
+    const angka = [1, 2, 3, 4, 5];
+    const limaBelas = adit.processNumber(angka);
+    console.log(limaBelas);
+    const angka2 = [2, 4, 6, 8];
+    const satu = adit.processNumber(angka2);
+    console.log(satu);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  //failed
+  try {
+    const bukanAngka = ["s", "5", "4", " 7"];
+    const bukan = adit.processNumber(bukanAngka);
+    console.log(bukan);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+
+console.log("===========================================");
